@@ -9,6 +9,8 @@
 - [notes/lab-2026-12-17.md](notes/lab-2026-12-17.md) — 机房课实录：路由器配 IP → 开接口 → ping 通 → 保存
 - [notes/cheatsheet.md](notes/cheatsheet.md) — 命令小抄
 - [notes/competition-plan.md](notes/competition-plan.md) — ZZ016 赛题拆解与 4 天备赛计划
+- [notes/app-security-test.md](notes/app-security-test.md) — 某灰产工具 App 虚拟机测试报告（行为分析）
+- [notes/ai-security-compliance.md](notes/ai-security-compliance.md) — AI 安全与数据合规课堂笔记
 
 ## 常用口诀
 
